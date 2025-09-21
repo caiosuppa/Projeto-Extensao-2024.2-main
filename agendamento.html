@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento</title>
+    <link rel="stylesheet" href="css/agendamento.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="img/logo.icon">
+    <script src="js/script.js"></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-bar">
+            <section class="logo">
+                <figure>
+                    <a href="./index.html">
+                        <img class="logo-img" src="./img/logo.jpg">
+                    </a>
+                </figure>
+            </section>
+            <section class="nav-list">
+                <ul>
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./agendamento.html">Agendamentos</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#">Procedimentos</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="facial.html">Facial</a></li>
+                            <li><a class="dropdown-item" href="corporalm.html">Corporal</a></li>
+                            <li><a class="dropdown-item" href="bronzeamento.html">Bronzeamento</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="./pagina-da-bio.html">Sobre</a></li>
+                </ul>
+            </section>
+            <section class="mobile-menu-icon">
+                <button><img onclick="menuShow()" class="icon-open" src="../css/img-CSS/hamburguerWhite.png" alt="hamburguerWhite"></button>
+            </section>
+        </nav>
+        <section class="mobile-menu">
+            <ul>
+                <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="./facial.html">Procedimentos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+            </ul>
+        </section>
+    </header>
+
+    <section class="mobile-menu">
+        <ul>
+            <li class="nav-item-open"><a class="nav-link-open" href="#">Inicio</a></li>
+            <li class="nav-item-open"><a class="nav-link-open" href="#">Procedimentos</a></li>
+            <li class="nav-item-open"><a class="nav-link-open" href="#">Sobre</a></li>
+        </ul>
+    </section>
+<main>
+    <!-- Cabeçalho e escolha da categoria -->
+        <h1 class="titulo">Escolha uma categoria de procedimento</h1>
+    
+    <!-- Navegação de categorias (os botões mantêm as classes utilizadas no JS e CSS) -->
+    <nav aria-label="Categorias de Procedimento">
+      <ul class="cards">
+        <li>
+          <button type="button" class="card categoria" onclick="escolherProcedimento('facial', event)">
+            <img src="css/img-CSS/img-agendamento/LimpezaFacial2.jpg" alt="Ícone para procedimento Facial">
+            <p>Facial</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card categoria" onclick="escolherProcedimento('corporal', event)">
+            <img src="css/img-CSS/img-agendamento/Corporal.webp" alt="Ícone para procedimento Corporal">
+            <p>Corporal</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card categoria" onclick="escolherProcedimento('bronzeamento', event)">
+            <img src="css/img-CSS/img-agendamento/bronzeamento.jpg" alt="Ícone para bronzeamento">
+            <p>Bronzeamento</p>
+          </button>
+        </li>
+      </ul>
+    </nav>
+    
+    <!-- Procedimentos Faciais -->
+    <section id="facial" class="procedimento-opcoes">
+      <div class="procedimento-text"><h3>Procedimentos Faciais</h3></div>
+      <ul class="cards">
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Facial', 'Limpeza Facial', event)">
+            <img src="css/img-CSS/img-agendamento/LimpezaFacial2.jpg" alt="Limpeza Facial ">
+            <p>Limpeza Facial</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Facial', 'Remoção de Verrugas', event)">
+            <img src="css/img-CSS/img-agendamento/remocaoverruga.jpg" alt="Remocao de Verrugas">
+            <p>Remoção de Verrugas</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Facial', 'Alongamento de Cílios', event)">
+            <img src="css/img-CSS/img-agendamento/alungamentocilios.jpg" alt="Alongamento de Cílios">
+            <p>Alongamento de Cílios</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Facial', 'Design de Sobrancelhas', event)">
+            <img src="css/img-CSS/img-agendamento/designsombrancelha.jpg" alt="Design de Sobrancelhas">
+            <p>Design de Sobrancelhas</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Facial', 'Ext. de Cílios', event)">
+            <img src="css/img-CSS/Extensaofioafio.jpeg" alt="Ext. de Cílios">
+            <p>Ext. de Cílios</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Facial', 'Microagulhamento', event)">
+            <img src="css/img-CSS/img-agendamento/microagulhamento.jpg" alt="Microagulhamento">
+            <p>Microagulhamento</p>
+          </button>
+        </li>
+      </ul>
+    </section>
+    
+    <!-- Corporais -->
+    <section id="corporal" class="procedimento-opcoes">
+    <div class="procedimento-text"><h3>Procedimentos Corporais</h3></div>
+      <ul class="cards">
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Corporal', 'Drenagem Linfática', event)">
+            <img src="css/img-CSS/img-agendamento/drenagemlinfatica.jpg" alt="Drenagem Linfática">
+            <p>Drenagem Linfática</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Corporal', 'Massagem Relaxante', event)">
+            <img src="css/img-CSS/img-agendamento/massagem.jpg" alt="Massagem Relaxante">
+            <p>Massagem Relaxante</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Corporal', 'Massagem Modeladora', event)">
+            <img src="css/img-CSS/img-agendamento/massagem-modeladora.jpg" alt="Massagem Modeladora">
+            <p>Massagem Modeladora</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('Corporal', 'Ventosaterapia', event)">
+            <img src="css/img-CSS/img-agendamento/Ventosaterapia.jpg" alt="Ventosaterapia">
+            <p>Ventosaterapia</p>
+          </button>
+        </li>
+      </ul>
+    </section>
+    
+    <!-- Bronzeamento -->
+    <section id="bronzeamento" class="procedimento-opcoes">
+    <div class="procedimento-text"><h3>Bronzeamento</h3></div>
+      <ul class="cards">
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('bronzeamento', 'Bronzeamento Natural', event)">
+            <img src="css/img-CSS/img-agendamento/bronzeamento.jpg" alt="Bronzeamento Natural">
+            <p>Bronzeamento Natural</p>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="card procedimento" onclick="selecionarProcedimento('bronzeamento', 'Bronzeamento na Cabine', event)">
+            <img src="css/img-CSS/img-agendamento/bronzeamento-cabine.jpg" alt="Bronzeamento na Cabine">
+            <p>Bronzeamento Cabine</p>
+          </button>
+        </li>
+      </ul>
+    </section>
+    
+    <!-- Mensagem de procedimento selecionado e envio para WhatsApp -->
+    <section>
+      <p id="selecionado"></p>
+      <button type="button" onclick="enviarParaWhatsApp()">Enviar para WhatsApp</button>
+    </section>
+    
+  </main> 
+    <footer>
+        <section id="footer-content">
+            <section id="nome">
+                <img src="./img/logo.jpg" alt="logo" id="logo">
+            </section>
+            <section id="footer-contato"> 
+                <h3>Contato</h3>
+
+                <section id="footer-rede-social">
+                    <a onclick="openWhatsApp()" class="footer-link" id="whatsapp"> 
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    
+                    <a href="https://www.instagram.com/marcia.beauty_?igsh=M2FueGN6ZzlwdThz" target="_blank" class="footer-link" id="instagram"> 
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://vm.tiktok.com/ZMh3FbqBy/" target="_blank" class="footer-link" id="tiktok"> 
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </section>
+            </section>
+        
+
+        <section>
+            <ul class="footer-list">
+                <h3>Sobre Nós</h3>
+                <li>
+                    <a href="./pagina-da-bio.html" class="footer-link">Biografia</a> 
+                </li>
+                <li>
+                    <a href="https://g.co/kgs/A9Fg9aX" target="_blank" class="footer-link">Local</a> 
+                </li>
+            </ul>
+        </section>
+        <section>
+
+            <ul class="footer-list">
+                <h3>Queridinhos</h3>
+                <li>
+                    <a href="facial.html" class="footer-link">Cuidados com o Rosto</a> 
+                </li>
+                <li>
+                    <a href="Bronzeamento.html" class="footer-link">Bronzeamento</a> 
+                </li>
+            </ul>
+        </section>
+        </section>
+        <section id="footer_copyright">
+        Rua Edilene Gonçalves Santiago, 320 - Jardim Napoli Itaquaquecetuba, SP | Contato: +55 11 98016-9034  | Email: marciasouza.f@hotmail.com
+        </section>
+        <section id="footer_copyright">
+            &#169; 2025 All Rights Reserved
+        </section>
+   
+    </footer>
+    <a>
+    <figure class="whatsapp-icon" onclick="openWhatsApp()">
+        <img src="css/img-CSS/logoWhatsapp.png">
+    </figure>
+    </a>
+</body>
+</html>

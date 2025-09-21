@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width-device-width, initial-scale=1.0"></meta>
+    <title>Ateliê Marcia Souza</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/menu-principal.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="img/logo.icon">
+</head>
+<body class="body">
+    <header class="header">
+        <nav class="nav-bar">
+            <section class="logo">
+                <figure>
+                    <a href="./index.html">
+                        <img class="logo-img" src="./img/logo.jpg">
+                    </a>
+                </figure>
+            </section>
+            <section class="nav-list">
+                <ul>
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./agendamento.html">Agendamentos</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#">Procedimentos</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="facial.html">Facial</a></li>
+                            <li><a class="dropdown-item" href="corporalm.html">Corporal</a></li>
+                            <li><a class="dropdown-item" href="bronzeamento.html">Bronzeamento</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="./pagina-da-bio.html">Sobre</a></li>
+                </ul>
+            </section>
+            <section class="mobile-menu-icon">
+                <button><img onclick="menuShow()" class="icon-open" src="../css/img-CSS/hamburguerWhite.png" alt="hamburguerWhite"></button>
+            </section>
+        </nav>
+        <section class="mobile-menu">
+            <ul>
+                <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="./facial.html">Procedimentos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+            </ul>
+        </section>
+    </header>
+
+    <section class="mobile-menu">
+        <ul>
+            <li class="nav-item-open"><a class="nav-link-open" href="#">Inicio</a></li>
+            <li class="nav-item-open"><a class="nav-link-open" href="#">Procedimentos</a></li>
+            <li class="nav-item-open"><a class="nav-link-open" href="#">Sobre</a></li>
+        </ul>
+    </section>
+
+    <main class="content">
+        <section class="hidden" id="initial-content">
+            <figure class="section-image">
+                <a href=facial.html><img src="css/img-CSS/tratamentoFacial.jpg" alt="Tratamento-Facial-placeholder" title="Tratamento-Facial-placeholder"></a>
+            </figure>
+            <section class="texto">
+                <h1>Cuidados Faciais</h1>
+                <p><strong>Cuide da sua pele, comece pelo essencial!</strong>
+                    A limpeza facial é o primeiro passo para uma pele saudável e radiante. Remova impurezas, e mantenha o frescor que sua pele merece. Descubra nossos tratamentos personalizados para deixar sua pele limpa, hidratada e renovada. Agende agora e sinta a diferença!</p>
+            </section>
+        </section>
+        <section class="hidden">
+            <figure class="section-image">
+                <a href="corporalm.html"> <img src="css/img-CSS/massagemModeladora.jpg" alt="Massagem-Modeladora-placeholder" title="Massagem-Modeladora-placeholder"></a>
+            </figure>
+            <section class="texto">
+                <h1>Tratamento Corporal</h1>
+                <p><strong>Renove sua pele com uma limpeza corporal!</strong>
+                    Elimine impurezas, células mortas e recupere o brilho natural da sua pele. Perfeita para quem busca frescor e maciez no dia a dia. Agende agora e sinta a diferença!</p>
+            </section>
+        </section>
+        <section class="hidden">
+            <figure class="section-image">
+                <a href="bronzeamento.html"> <img src="css/img-CSS/bronzeamento.png" alt="bronzeamento-placeholder"  title="bronzeamento-placeholder"></a>
+            </figure>
+            <section class="texto">
+                <h1>Bronzeamento</h1>
+                <p><strong>Bronzeado dos sonhos, de forma segura e uniforme!</strong>
+                    Realce sua beleza com nossos tratamentos de bronzeamento personalizados. Obtenha um tom dourado impecável, sem abrir mão da saúde da sua pele. Experimente uma pele radiante o ano todo, com conforto e segurança. Agende sua sessão e brilhe como nunca!</p>
+            </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <section id="footer-content">
+            <section id="nome">
+                <img src="./img/logo.jpg" alt="logo" id="logo">
+            </section>
+            <section id="footer-contato"> 
+                <h3>Contato</h3>
+
+                <section id="footer-rede-social">
+                    <a onclick="openWhatsApp()" class="footer-link" id="whatsapp"> 
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    
+                    <a href="https://www.instagram.com/marcia.beauty_?igsh=M2FueGN6ZzlwdThz" target="_blank" class="footer-link" id="instagram"> 
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://vm.tiktok.com/ZMh3FbqBy/" target="_blank" class="footer-link" id="tiktok"> 
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </section>
+            </section>
+        
+
+        <section>
+            <ul class="footer-list">
+                <h3>Sobre Nós</h3>
+                <li>
+                    <a href="./pagina-da-bio.html" class="footer-link">Biografia</a> 
+                </li>
+                <li>
+                    <a href="https://g.co/kgs/A9Fg9aX" target="_blank" class="footer-link">Local</a> 
+                </li>
+            </ul>
+        </section>
+        <section>
+
+            <ul class="footer-list">
+                <h3>Queridinhos</h3>
+                <li>
+                    <a href="facial.html" class="footer-link">Cuidados com o Rosto</a> 
+                </li>
+                <li>
+                    <a href="Bronzeamento.html" class="footer-link">Bronzeamento</a> 
+                </li>
+            </ul>
+        </section>
+        </section>
+        <section id="footer_copyright">
+        Rua Edilene Gonçalves Santiago, 320 - Jardim Napoli Itaquaquecetuba, SP | Contato: +55 11 98016-9034  | Email: marciasouza.f@hotmail.com
+        </section>
+        <section id="footer_copyright">
+            &#169; 2025 All Rights Reserved
+        </section>
+   
+    </footer>
+
+    <!-- Logo flutuante WhatsApp -->
+    <section class="whatsapp-icon" onclick="openWhatsApp()">
+        <img src="css/img-CSS/logoWhatsapp.png">
+    </a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

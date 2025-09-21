@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio</title>
+    <link rel="stylesheet" href="./css/pagina-da-bio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="img/logo.icon">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav-bar">
+            <section class="logo">
+                <figure>
+                    <a href="./index.html">
+                        <img class="logo-img" src="./img/logo.jpg">
+                    </a>
+                </figure>
+            </section>
+            <section class="nav-list">
+                <ul>
+                    <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./agendamento.html">Agendamentos</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link" href="#">Procedimentos</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="facial.html">Facial</a></li>
+                            <li><a class="dropdown-item" href="corporalm.html">Corporal</a></li>
+                            <li><a class="dropdown-item" href="bronzeamento.html">Bronzeamento</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="./pagina-da-bio.html">Sobre</a></li>
+                </ul>
+            </section>
+            <section class="mobile-menu-icon">
+                <button><img onclick="menuShow()" class="icon-open" src="../css/img-CSS/hamburguerWhite.png" alt="hamburguerWhite"></button>
+            </section>
+        </nav>
+        <section class="mobile-menu">
+            <ul>
+                <li class="nav-item"><a class="nav-link" href="./index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link" href="./facial.html">Procedimentos</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Sobre</a></li>
+            </ul>
+        </section>
+    </header>
+
+
+    <section id="bio">
+        <section id="secao-de-perfil">
+            <figure id="foto-de-perfil">
+                <img src="./img/Imagem-de-perfil-da-empresaria.png" alt="Foto de perfil" id="imagem-de-pefil">
+            </figure>
+            <section id="secao-de-nome">
+                <h2 id="titulo-nome">Marciana Souza</h2>
+                <h3 id="titulo-profissao">Esteticista</h3>
+                <p id="texto-da-bio">Depois de 24 anos trabalhando no ramo de lojas de roupa me vi desempregada e sem profissão, foi aí que através de um curso de depilação na casa aberta de Itaquá me acendeu a esperança de um novo recomeço profissional a partir deste momento me identifiquei com a area da beleza e assim fui me envolvendo cada dia mais, hoje são mais de 40 certificações na área onde realmente me encontrei e amo.</p>
+            </section>
+        </section>
+        
+        
+        <section id="secao-de-certificados">
+            <h2 id="titulo_certificado">Certificados</h2> 
+            <section class="carousel-container">
+                <figure class="carousel-slide">
+                    <img class="carousel-image" src="./img/Bronzeamento-natural.jpg" alt="certificado" title="bronzeamento natural">
+                    <img class="carousel-image" src="./img/academia-da-micropigmentacao.jpg" alt="certificado" title="academia da micropigmentacao">
+                    <img class="carousel-image" src="./img/design-de-sobrancelhas.jpg" alt="certificado" title="design de sobrancelhas">
+                    <img class="carousel-image" src="./img/qualificacao.jpg" alt="certificado" title="qualificacao">
+                    <img class="carousel-image" src="./img/certificado-de-excelecia.jpg" alt="certificado" title="excelecia">
+                    <img class="carousel-image" src="./img/cursos-palestras-eventos-workshops.jpg" alt="certificado" title="cursos, palestras, eventos e workshops">
+                    <img class="carousel-image" src="./img/Escola-tecnica-sequencial.jpg" alt="certificado" title="escola tecnica sequencial">
+                    <img class="carousel-image" src="./img/jato-de-plasma.jpg" alt="certificado" title="jato de plasma">
+
+
+                </figure>
+                <section class="nav-buttons">
+                    <button id="prevBtn">&#10094;</button>
+                    <button id="nextBtn">&#10095;</button>
+                </section>
+            </section>
+        
+    
+        </section>
+    </section>
+
+    
+    <footer id="rodape">
+        <section id="footer-content">
+            <section id="nome">
+                <img src="./img/logo.jpg" alt="logo" id="logo">
+            </section>
+            <section id="footer-contato"> 
+                <h3>Contato</h3>
+    
+                <section id="footer-rede-social">
+                    <a onclick="openWhatsApp()" class="footer-link" id="whatsapp"> 
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                        
+                    <a href="https://www.instagram.com/marcia.beauty_?igsh=M2FueGN6ZzlwdThz" target="_blank" class="footer-link" id="instagram"> 
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://vm.tiktok.com/ZMh3FbqBy/" target="_blank" class="footer-link" id="tiktok"> 
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </section>
+            </section>
+            
+    
+        <section>
+            <ul class="footer-list">
+                <h3>Sobre Nós</h3>
+                <li>
+                    <a href="./pagina-da-bio.html" class="footer-link">Biografia</a> 
+                </li>
+                <li>
+                    <a href="https://g.co/kgs/A9Fg9aX" target="_blank" class="footer-link">Local</a> 
+                </li>
+            </ul>
+        </section>
+        <section>
+    
+            <ul class="footer-list">
+                <h3>Queridinhos</h3>
+                <li>
+                    <a href="./facial.html" class="footer-link">Cuidados com o Rosto</a> 
+                </li>
+                <li>
+                    <a href="./Bronzeamento.html" class="footer-link">Bronzeamento</a> 
+                </li>
+            </ul>
+        </section>
+        </section>
+        <section id="footer_copyright">
+        Rua Edilene Gonçalves Santiago, 320 - Jardim Napoli Itaquaquecetuba, SP | Contato: +55 11 98016-9034  | Email: marciasouza.f@hotmail.com
+        </section>   
+        <section id="footer_copyright">
+            &#169; 2025 All Rights Reserved
+        </section>
+       
+    </footer>
+
+    <script src="./js/script.js"></script>
+    <script src="./js/carrosel.js"></script>
+</body>
+</html>
